@@ -2,10 +2,10 @@
 name        = "GitHub Dark Colorblind"
 author      = "Based on GitHub's VS Code theme (Primer)"
 mode        = "dark"
-description = "GitHub Dark Colorblind, ported from the official GitHub VS Code theme (v6.3.5)."
+description = "GitHub Dark Colorblind, ported from the official GitHub VS Code theme (v6.5.0)."
 
 # Every colour is taken verbatim from GitHub's official VS Code theme,
-# "GitHub Dark Colorblind" (github-vscode-theme 6.3.5, themes/dark-colorblind.json).
+# "GitHub Dark Colorblind" (github-vscode-theme 6.5.0, themes/dark-colorblind.json).
 # The VS Code key each value comes from is noted alongside it.
 
 [terminal]
