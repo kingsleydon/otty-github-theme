@@ -2,18 +2,18 @@
 name        = "GitHub Dark Dimmed"
 author      = "Based on GitHub's VS Code theme (Primer)"
 mode        = "dark"
-description = "GitHub Dark Dimmed, ported from the official GitHub VS Code theme (v6.3.5)."
+description = "GitHub Dark Dimmed, ported from the official GitHub VS Code theme (v6.5.0)."
 
 # Every colour is taken verbatim from GitHub's official VS Code theme,
-# "GitHub Dark Dimmed" (github-vscode-theme 6.3.5, themes/dark-dimmed.json).
+# "GitHub Dark Dimmed" (github-vscode-theme 6.5.0, themes/dark-dimmed.json).
 # The VS Code key each value comes from is noted alongside it.
 
 [terminal]
-foreground           = "#ADBAC7"   # terminal.foreground
+foreground           = "#D1D7E0"   # terminal.foreground
 background           = "#22272E"   # editor.background
 cursor               = "#539BF5"   # editorCursor.foreground
 cursor-text          = "#22272E"
-selection-foreground = "#ADBAC7"   # terminal.foreground
+selection-foreground = "#D1D7E0"   # terminal.foreground
 selection-background = "#264F78"   # VS Code default (theme leaves it unset)
 # palette: terminal.ansiBlack … ansiWhite, then ansiBrightBlack … ansiBrightWhite
 palette = [
@@ -30,7 +30,7 @@ color = "#539BF5"
 color = "#539BF5"
 
 [token]
-foreground = "#ADBAC7"   # foreground
+foreground = "#D1D7E0"   # foreground
 secondary  = "#768390"   # descriptionForeground
 tertiary   = "#636E7B"   # terminal.ansiBrightBlack
 accent     = "#539BF5"   # textLink.foreground
@@ -72,18 +72,18 @@ font-weight = 400
 
 [tab.hover]
 background = "#636E7B1A"           # list.hoverBackground
-foreground = "#ADBAC7"             # list.hoverForeground
+foreground = "#D1D7E0"             # list.hoverForeground
 
 [tab.active]
 background      = "#636E7B66"      # list.activeSelectionBackground
-foreground      = "#ADBAC7"        # list.activeSelectionForeground
+foreground      = "#D1D7E0"        # list.activeSelectionForeground
 font-weight     = 600
 indicator       = "bar"
 indicator-color = "#EC775C"        # activityBar.activeBorder
 
 [tab.active.unfocused]
 background      = "#636E7B66"      # list.inactiveSelectionBackground
-foreground      = "#ADBAC7"        # list.inactiveSelectionForeground
+foreground      = "#D1D7E0"        # list.inactiveSelectionForeground
 indicator-color = "#444C56"        # tab.unfocusedActiveBorderTop
 
 # Top/bottom tab strip = VS Code's editor tabs.
@@ -101,7 +101,7 @@ background = "#22272E"             # tab.hoverBackground
 
 [tab-bar.tab.active]
 background      = "#22272E"        # tab.activeBackground
-foreground      = "#ADBAC7"        # tab.activeForeground
+foreground      = "#D1D7E0"        # tab.activeForeground
 indicator-color = "#EC775C"        # tab.activeBorderTop
 
 [container]

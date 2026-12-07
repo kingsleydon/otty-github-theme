@@ -2,10 +2,10 @@
 name        = "GitHub Dark High Contrast"
 author      = "Based on GitHub's VS Code theme (Primer)"
 mode        = "dark"
-description = "GitHub Dark High Contrast, ported from the official GitHub VS Code theme (v6.3.5)."
+description = "GitHub Dark High Contrast, ported from the official GitHub VS Code theme (v6.5.0)."
 
 # Every colour is taken verbatim from GitHub's official VS Code theme,
-# "GitHub Dark High Contrast" (github-vscode-theme 6.3.5, themes/dark-high-contrast.json).
+# "GitHub Dark High Contrast" (github-vscode-theme 6.5.0, themes/dark-high-contrast.json).
 # The VS Code key each value comes from is noted alongside it.
 
 [terminal]

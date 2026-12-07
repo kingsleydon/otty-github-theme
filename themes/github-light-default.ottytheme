@@ -2,10 +2,10 @@
 name        = "GitHub Light Default"
 author      = "Based on GitHub's VS Code theme (Primer)"
 mode        = "light"
-description = "GitHub Light Default, ported from the official GitHub VS Code theme (v6.3.5)."
+description = "GitHub Light Default, ported from the official GitHub VS Code theme (v6.5.0)."
 
 # Every colour is taken verbatim from GitHub's official VS Code theme,
-# "GitHub Light Default" (github-vscode-theme 6.3.5, themes/light-default.json).
+# "GitHub Light Default" (github-vscode-theme 6.5.0, themes/light-default.json).
 # The VS Code key each value comes from is noted alongside it.
 
 [terminal]
