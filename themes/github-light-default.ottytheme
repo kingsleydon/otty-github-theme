@@ -2,10 +2,10 @@
 name        = "GitHub Light Default"
 author      = "Based on GitHub's VS Code theme (Primer)"
 mode        = "light"
-description = "GitHub Light Default, ported from the official GitHub VS Code theme (v6.3.5)."
+description = "GitHub Light Default, ported from the official GitHub VS Code theme (v6.6.1)."
 
 # Every colour is taken verbatim from GitHub's official VS Code theme,
-# "GitHub Light Default" (github-vscode-theme 6.3.5, themes/light-default.json).
+# "GitHub Light Default" (github-vscode-theme 6.6.1, themes/light-default.json).
 # The VS Code key each value comes from is noted alongside it.
 
 [terminal]
@@ -17,10 +17,10 @@ selection-foreground = "#1F2328"   # terminal.foreground
 selection-background = "#ADD6FF"   # VS Code default (theme leaves it unset)
 # palette: terminal.ansiBlack … ansiWhite, then ansiBrightBlack … ansiBrightWhite
 palette = [
-    "#24292F", "#CF222E", "#116329", "#4D2D00",
-    "#0969DA", "#8250DF", "#1B7C83", "#6E7781",
-    "#57606A", "#A40E26", "#1A7F37", "#633C01",
-    "#218BFF", "#A475F9", "#3192AA", "#8C959F",
+    "#1F2328", "#CF222E", "#116329", "#4D2D00",
+    "#0969DA", "#8250DF", "#1B7C83", "#59636E",
+    "#393F46", "#A40E26", "#1A7F37", "#633C01",
+    "#218BFF", "#A475F9", "#3192AA", "#818B98",
 ]
 
 [cursor.bar]
@@ -31,20 +31,20 @@ color = "#0969DA"
 
 [token]
 foreground = "#1F2328"   # foreground
-secondary  = "#656D76"   # descriptionForeground
-tertiary   = "#57606A"   # terminal.ansiBrightBlack
+secondary  = "#59636E"   # descriptionForeground
+tertiary   = "#393F46"   # terminal.ansiBrightBlack
 accent     = "#0969DA"   # textLink.foreground
 success    = "#116329"   # terminal.ansiGreen
 warning    = "#4D2D00"   # terminal.ansiYellow
-danger     = "#CF222E"   # errorForeground
-hover-bg   = "#EAEEF280" # list.hoverBackground
-active-bg  = "#AFB8C133" # list.activeSelectionBackground
+danger     = "#D1242F"   # errorForeground
+hover-bg   = "#818B981A" # list.hoverBackground
+active-bg  = "#818B9826" # list.activeSelectionBackground
 radius     = 6
 
 [panel]
 background = "#FFFFFF"   # editor.background
 surface    = "#FFFFFF"   # editorWidget.background
-border     = "#D0D7DE"   # panel.border
+border     = "#D1D9E0"   # panel.border
 
 [window]
 background = "#FFFFFF"
@@ -52,49 +52,49 @@ material   = "none"
 
 [titlebar]
 background  = "#FFFFFF"  # titleBar.activeBackground
-foreground  = "#656D76"  # titleBar.activeForeground
+foreground  = "#59636E"  # titleBar.activeForeground
 font-weight = 500
 
 [titlebar.unfocused]
 background = "#F6F8FA"   # titleBar.inactiveBackground
-foreground = "#656D76"   # titleBar.inactiveForeground
+foreground = "#59636E"   # titleBar.inactiveForeground
 
 # Session list = VS Code's Explorer list + Activity Bar indicator.
 [sidebar]
 background   = "#F6F8FA"           # sideBar.background
-border-right = "1px solid #D0D7DE" # sideBar.border
+border-right = "1px solid #D1D9E0" # sideBar.border
 material     = "none"
 
 [tab]
 radius      = 6
-foreground  = "#656D76"            # activityBar.inactiveForeground
+foreground  = "#59636E"            # activityBar.inactiveForeground
 font-weight = 400
 
 [tab.hover]
-background = "#EAEEF280"           # list.hoverBackground
+background = "#818B981A"           # list.hoverBackground
 foreground = "#1F2328"             # list.hoverForeground
 
 [tab.active]
-background      = "#AFB8C133"      # list.activeSelectionBackground
+background      = "#818B9826"      # list.activeSelectionBackground
 foreground      = "#1F2328"        # list.activeSelectionForeground
 font-weight     = 600
 indicator       = "bar"
 indicator-color = "#FD8C73"        # activityBar.activeBorder
 
 [tab.active.unfocused]
-background      = "#AFB8C133"      # list.inactiveSelectionBackground
+background      = "#818B9826"      # list.inactiveSelectionBackground
 foreground      = "#1F2328"        # list.inactiveSelectionForeground
-indicator-color = "#D0D7DE"        # tab.unfocusedActiveBorderTop
+indicator-color = "#D1D9E0"        # tab.unfocusedActiveBorderTop
 
 # Top/bottom tab strip = VS Code's editor tabs.
 [tab-bar]
 background    = "#F6F8FA"           # editorGroupHeader.tabsBackground
-border-bottom = "1px solid #D0D7DE" # editorGroupHeader.tabsBorder
+border-bottom = "1px solid #D1D9E0" # editorGroupHeader.tabsBorder
 
 [tab-bar.tab]
 background = "#F6F8FA"             # tab.inactiveBackground
-foreground = "#656D76"             # tab.inactiveForeground
-border     = "1px solid #D0D7DE"   # tab.border
+foreground = "#59636E"             # tab.inactiveForeground
+border     = "1px solid #D1D9E0"   # tab.border
 
 [tab-bar.tab.hover]
 background = "#FFFFFF"             # tab.hoverBackground
@@ -109,5 +109,5 @@ background = "#FFFFFF"             # editor.background
 radius     = 0
 
 [divider]
-color = "#D0D7DE"                  # editorGroup.border
+color = "#D1D9E0"                  # editorGroup.border
 width = 1
